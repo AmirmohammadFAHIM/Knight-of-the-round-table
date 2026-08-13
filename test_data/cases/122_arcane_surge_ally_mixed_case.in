@@ -1,0 +1,10 @@
+signup -username e6a -password a12345A@
+signup -username e6b -password b12345B@
+login -username e6a -password a12345A@
+play against e6b
+Morgan
+Galahad
+Arthur
+Merlin
+skill -s arcane surge -k MeRlIn
+exit

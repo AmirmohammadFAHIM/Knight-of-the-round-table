@@ -1,0 +1,24 @@
+signup -username d3a -password a12345A@
+signup -username d3b -password b12345B@
+login -username d3a -password a12345A@
+play against d3b
+Arthur
+Merlin
+Galahad
+Lancelot
+skip turn
+skill -s fireball -k Lancelot
+skip turn
+skip turn
+skill -s fireball -k Lancelot
+skip turn
+skip turn
+skill -s fireball -k Lancelot
+skip turn
+skip turn
+skill -s fireball -k Lancelot
+skip turn
+skip turn
+skip turn
+skill -s heal -k Lancelot
+exit

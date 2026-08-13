@@ -1,0 +1,10 @@
+signup -username c3a -password a12345A@
+signup -username c3b -password b12345B@
+login -username c3a -password a12345A@
+play against c3b
+Arthur
+Lancelot
+Morgan
+Merlin
+skill -s shield bash -k Merlin
+exit

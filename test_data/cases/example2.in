@@ -1,0 +1,39 @@
+signup -username nafise -password n12345N@
+signup -username NAFISE -password N12345N@
+login -username nAfIsE -password n12345n@
+login -username nafise -password n12345N@
+show knights details
+play against nAfIsE
+play against nafise
+play against NAFISE
+Mordred
+lancelot
+galahad
+morgan
+show details
+show turn
+skill -s strike command
+skip turn
+skill -s berserk -k lancelot
+show stats -k galahad -u NAFISE
+skip turn
+skill -s arcane surge -k galahad
+skill -s strike command
+skill -s slash -k morgan
+show details
+skill -s cleanse
+skip turn
+skip turn
+skip turn
+show details
+skip turn
+attack -k Mordred
+skill -s shield bash -k galahad
+skill -s slash -k galahad
+skill -s fireball -k Mordred
+skill -s shield bash -k galahad
+show stats -k galahad -u NAFISE
+show stats -k morgan -u NAFISE
+skill -s slash -k morgan
+logout
+exit

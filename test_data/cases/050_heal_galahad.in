@@ -1,0 +1,10 @@
+signup -username ha -password a12345A@
+signup -username hb -password b12345B@
+login -username ha -password a12345A@
+play against hb
+Galahad
+Lancelot
+Morgan
+Merlin
+skill -s heal
+exit

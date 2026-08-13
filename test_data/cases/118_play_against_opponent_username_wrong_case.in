@@ -1,0 +1,5 @@
+signup -username pAa -password a12345A@
+signup -username pab -password b12345B@
+login -username pab -password b12345B@
+play against PAA
+exit

@@ -1,0 +1,6 @@
+signup -username a -password a12345A@
+signup -username b -password b12345B@
+login -username a -password a12345A@
+play against b
+notAKnight
+exit

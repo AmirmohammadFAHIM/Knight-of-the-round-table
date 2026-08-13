@@ -1,0 +1,35 @@
+signup -username lfa -password a12345A@
+signup -username lfb -password b12345B@
+login -username lfa -password a12345A@
+play against lfb
+Arthur
+Lancelot
+Morgan
+Merlin
+skill -s armor break
+skip turn
+skip turn
+skip turn
+skip turn
+skill -s fortify
+skip turn
+skip turn
+skip turn
+attack -k Merlin
+skip turn
+attack -k Arthur
+skip turn
+attack -k Lancelot
+skip turn
+skip turn
+skip turn
+skill -s rally
+skip turn
+skip turn
+skip turn
+skill -s shield bash -k Merlin
+skip turn
+skip turn
+skip turn
+show details
+exit

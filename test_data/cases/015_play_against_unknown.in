@@ -1,0 +1,4 @@
+signup -username a -password a12345A@
+login -username a -password a12345A@
+play against nobody999
+exit

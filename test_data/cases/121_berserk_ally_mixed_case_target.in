@@ -1,0 +1,10 @@
+signup -username e5a -password a12345A@
+signup -username e5b -password b12345B@
+login -username e5a -password a12345A@
+play against e5b
+Lancelot
+Galahad
+Morgan
+Merlin
+skill -s berserk -k GaLaHaD
+exit

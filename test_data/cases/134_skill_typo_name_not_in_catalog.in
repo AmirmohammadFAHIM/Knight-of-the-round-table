@@ -1,0 +1,10 @@
+signup -username f7a -password a12345A@
+signup -username f7b -password b12345B@
+login -username f7a -password a12345A@
+play against f7b
+Arthur
+Lancelot
+Morgan
+Merlin
+skill -s shieldbash -k Merlin
+exit

@@ -1,0 +1,10 @@
+signup -username e8a -password a12345A@
+signup -username e8b -password b12345B@
+login -username e8a -password a12345A@
+play against e8b
+Galahad
+Lancelot
+Morgan
+Merlin
+skill -s revive -k Morgan
+exit

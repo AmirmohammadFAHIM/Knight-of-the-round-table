@@ -1,0 +1,3 @@
+signup -username u1 -password a12345A@
+login -password a12345A@ -username u1
+exit

@@ -1,0 +1,17 @@
+signup -username icea -password a12345A@
+signup -username iceb -password b12345B@
+login -username icea -password a12345A@
+play against iceb
+Galahad
+Mordred
+Arthur
+Merlin
+skip turn
+skip turn
+skip turn
+skill -s ice blast -k Galahad
+skip turn
+skip turn
+skip turn
+show details
+exit

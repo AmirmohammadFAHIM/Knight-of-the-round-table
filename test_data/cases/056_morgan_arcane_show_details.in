@@ -1,0 +1,14 @@
+signup -username ara -password a12345A@
+signup -username arb -password b12345B@
+login -username ara -password a12345A@
+play against arb
+Morgan
+Galahad
+Arthur
+Merlin
+skill -s arcane surge -k Galahad
+skip turn
+skip turn
+skip turn
+show details
+exit

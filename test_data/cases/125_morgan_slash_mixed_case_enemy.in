@@ -1,0 +1,12 @@
+signup -username e9a -password a12345A@
+signup -username e9b -password b12345B@
+login -username e9a -password a12345A@
+play against e9b
+Arthur
+Lancelot
+Morgan
+Merlin
+skip turn
+skip turn
+skill -s slash -k ArThUr
+exit

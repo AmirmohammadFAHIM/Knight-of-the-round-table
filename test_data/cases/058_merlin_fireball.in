@@ -1,0 +1,13 @@
+signup -username mfa -password a12345A@
+signup -username mfb -password b12345B@
+login -username mfa -password a12345A@
+play against mfb
+Arthur
+Lancelot
+Morgan
+Merlin
+skip turn
+skip turn
+skip turn
+skill -s fireball -k Lancelot
+exit

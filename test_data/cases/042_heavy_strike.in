@@ -1,0 +1,10 @@
+signup -username wa -password a12345A@
+signup -username wb -password b12345B@
+login -username wa -password a12345A@
+play against wb
+Lancelot
+Galahad
+Arthur
+Merlin
+skill -s heavy strike -k Merlin
+exit

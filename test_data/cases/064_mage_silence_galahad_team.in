@@ -1,0 +1,13 @@
+signup -username sia -password a12345A@
+signup -username sib -password b12345B@
+login -username sia -password a12345A@
+play against sib
+Galahad
+Lancelot
+Morgan
+Merlin
+skip turn
+skip turn
+skip turn
+skill -s silence -k Merlin
+exit

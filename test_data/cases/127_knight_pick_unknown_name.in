@@ -1,0 +1,6 @@
+signup -username f0a -password a12345A@
+signup -username f0b -password b12345B@
+login -username f0a -password a12345A@
+play against f0b
+SirNotInGame
+exit

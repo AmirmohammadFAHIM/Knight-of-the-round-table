@@ -1,0 +1,22 @@
+signup -username kda -password a12345A@
+signup -username kdb -password b12345B@
+login -username kda -password a12345A@
+play against kdb
+Mordred
+Galahad
+Arthur
+Merlin
+skill -s slash -k Merlin
+skip turn
+skip turn
+skip turn
+skill -s slash -k Merlin
+skip turn
+skip turn
+skip turn
+skill -s slash -k Merlin
+skip turn
+skip turn
+skip turn
+skill -s slash -k Merlin
+exit

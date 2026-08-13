@@ -1,0 +1,14 @@
+signup -username moa -password a12345A@
+signup -username mob -password b12345B@
+login -username moa -password a12345A@
+play against mob
+Mordred
+Galahad
+Arthur
+Merlin
+skill -s fortify
+skip turn
+skip turn
+skip turn
+skill -s strike command
+exit

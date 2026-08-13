@@ -1,0 +1,6 @@
+signup -username e0a -password a12345A@
+signup -username e0b -password b12345B@
+login -username e0a -password a12345A@
+play against e0b
+Arthur foo
+exit

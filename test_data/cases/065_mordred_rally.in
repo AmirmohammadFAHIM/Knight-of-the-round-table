@@ -1,0 +1,10 @@
+signup -username rya -password a12345A@
+signup -username ryb -password b12345B@
+login -username rya -password a12345A@
+play against ryb
+Mordred
+Galahad
+Arthur
+Merlin
+skill -s rally
+exit

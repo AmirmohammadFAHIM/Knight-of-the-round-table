@@ -1,0 +1,10 @@
+signup -username w3a -password a12345A@
+signup -username w3b -password b12345B@
+login -username w3a -password a12345A@
+play against w3b
+Lancelot
+Arthur
+Mordred
+Merlin
+skill -s slash -k Mordred
+exit

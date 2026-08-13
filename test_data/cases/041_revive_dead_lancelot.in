@@ -1,0 +1,18 @@
+signup -username ra -password a12345A@
+signup -username rb -password b12345B@
+login -username ra -password a12345A@
+play against rb
+Galahad
+Lancelot
+Morgan
+Merlin
+skip turn
+skip turn
+skill -s fireball -k Lancelot
+skill -s fireball -k Lancelot
+skip turn
+skip turn
+skill -s fireball -k Lancelot
+skill -s fireball -k Lancelot
+skill -s revive -k Lancelot
+exit

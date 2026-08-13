@@ -1,0 +1,10 @@
+signup -username g0a -password a12345A@
+signup -username g0b -password b12345B@
+login -username g0a -password a12345A@
+play against g0b
+Arthur
+Lancelot
+Morgan
+Merlin
+attack Merlin -k
+exit

@@ -1,0 +1,10 @@
+signup -username baa -password a12345A@
+signup -username bab -password b12345B@
+login -username baa -password a12345A@
+play against bab
+Arthur
+Lancelot
+Morgan
+Merlin
+attack -k Morgan
+exit

@@ -1,0 +1,4 @@
+signup -username u1 -password a12345A@
+login -username u1 -password a12345A@
+show current menu
+exit

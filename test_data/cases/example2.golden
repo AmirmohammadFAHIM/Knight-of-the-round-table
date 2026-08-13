@@ -1,0 +1,129 @@
+registered Successfully
+registered Successfully
+username not found
+logged in successfully
+characters:
+--------------------
+name: Arthur - class: commander
+HP: 200 - attack: 50 - magic attack: 15 - defense: 60 - speed: 30
+skills: shield bash - fortify - armor break - rally
+--------------------
+name: Mordred - class: commander
+HP: 180 - attack: 40 - magic attack: 20 - defense: 50 - speed: 35
+skills: shield bash - strike command - armor break - rally
+--------------------
+name: Lancelot - class: warrior
+HP: 170 - attack: 60 - magic attack: 5 - defense: 70 - speed: 50
+skills: slash - heavy strike - life steal - berserk
+--------------------
+name: Galahad - class: healer
+HP: 150 - attack: 20 - magic attack: 25 - defense: 40 - speed: 70
+skills: heal - group heal - revive - cleanse
+--------------------
+name: Morgan - class: mage
+HP: 120 - attack: 10 - magic attack: 45 - defense: 35 - speed: 60
+skills: fireball - lightning strike - arcane surge - silence
+--------------------
+name: Merlin - class: mage
+HP: 130 - attack: 5 - magic attack: 55 - defense: 40 - speed: 55
+skills: fireball - lightning strike - ice blast - arcane surge
+--------------------
+invalid player name
+you can't play with yourself
+you're playing with NAFISE
+choosing knight for nafise:
+knight selected successfully
+choosing knight for nafise:
+knight selected successfully
+choosing knight for NAFISE:
+knight selected successfully
+choosing knight for NAFISE:
+knight selected successfully
+mobarake kheylia
+nafise's Mordred details: 
+--------------------
+skills: 
+shield bash-> AP: 3
+strike command-> AP: 5
+armor break-> AP: 2
+rally-> AP: 4
+--------------------
+AP: 3
+--------------------
+charms: 
+you have no charms on yourself
+you are now playing as nafise's Mordred
+you don't have enough AP
+Lancelot is playing...
+Lancelot lost 20% HP
+Lancelot's attack buffed by 60%
+Galahad is playing...
+name: Galahad - class: healer
+HP: 150 - attack: 20 - magic attack: 25 - defense: 40 - speed: 70
+Morgan is playing...
+Galahad's magic buffed by 30%
+Mordred is playing...
+strike command dealt 28 damage to Galahad
+strike command dealt 30 damage to Morgan
+Lancelot is playing...
+slash dealt 86 damage to Morgan
+Galahad is playing...
+NAFISE's Galahad details: 
+--------------------
+skills: 
+heal-> AP: 2
+group heal-> AP: 5
+revive-> AP: 4
+cleanse-> AP: 3
+--------------------
+AP: 5
+--------------------
+charms: 
+magic attack got buffed by: 30%
+debuffs removed
+Morgan is playing...
+Mordred is playing...
+Lancelot is playing...
+Galahad is playing...
+NAFISE's Galahad details: 
+--------------------
+skills: 
+heal-> AP: 2
+group heal-> AP: 5
+revive-> AP: 4
+cleanse-> AP: 3
+--------------------
+AP: 4
+--------------------
+charms: 
+magic attack got buffed by: 30%
+Morgan is playing...
+you dealt 12 damage to Mordred
+Mordred is playing...
+shield bash dealt 28 damage to Galahad
+Galahad got stunned
+Lancelot is playing...
+slash dealt 84 damage to Galahad
+Morgan is playing...
+fireball dealt 45 damage to Mordred
+Mordred is playing...
+shield bash dealt 28 damage to Galahad
+Galahad is dead!
+Galahad got stunned
+Lancelot is playing...
+name: Galahad - class: healer
+HP: 0 - attack: 20 - magic attack: 32 - defense: 40 - speed: 70
+name: Morgan - class: mage
+HP: 4 - attack: 10 - magic attack: 45 - defense: 35 - speed: 60
+slash dealt 86 damage to Morgan
+Morgan is dead!
+war has ended
+--------------------
+winner: nafise - points: 418
+nafise's Mordred: damage dealt: 114 - HP remained: 123 - alive - point: 85
+nafise's Lancelot: damage dealt: 256 - HP remained: 136 - alive - point: 333
+--------------------
+loser: NAFISE - points: -213
+NAFISE's Galahad: damage dealt: 0 - HP remained: 0 - dead - point: -150
+NAFISE's Morgan: damage dealt: 57 - HP remained: 0 - dead - point: -63
+logged out successfully

@@ -1,0 +1,6 @@
+signup -username u1 -password a12345A@
+login -username u1 -password a12345A@
+scoreboard
+nope
+back
+exit

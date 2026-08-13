@@ -1,0 +1,10 @@
+signup -username kca -password a12345A@
+signup -username kcb -password b12345B@
+login -username kca -password a12345A@
+play against kcb
+ArThUr
+LaNcElOt
+MoRgAn
+MeRlIn
+show turn
+exit

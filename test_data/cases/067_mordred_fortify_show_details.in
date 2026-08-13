@@ -1,0 +1,11 @@
+signup -username fma -password a12345A@
+signup -username fmb -password b12345B@
+login -username fma -password a12345A@
+play against fmb
+Mordred
+Galahad
+Arthur
+Merlin
+skill -s fortify
+show details
+exit

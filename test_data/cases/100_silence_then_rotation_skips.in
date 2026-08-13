@@ -1,0 +1,18 @@
+signup -username s8a -password a12345A@
+signup -username s8b -password b12345B@
+login -username s8a -password a12345A@
+play against s8b
+Arthur
+Lancelot
+Morgan
+Merlin
+skip turn
+skip turn
+skip turn
+skill -s silence -k Arthur
+skip turn
+skip turn
+skip turn
+skip turn
+show turn
+exit

@@ -1,0 +1,11 @@
+signup -username hva -password a12345A@
+signup -username hvb -password b12345B@
+login -username hva -password a12345A@
+play against hvb
+Lancelot
+Galahad
+Arthur
+Merlin
+skill -s heavy strike -k Merlin
+show details
+exit

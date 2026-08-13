@@ -1,0 +1,10 @@
+signup -username d5a -password a12345A@
+signup -username d5b -password b12345B@
+login -username d5a -password a12345A@
+play against d5b
+Arthur
+Lancelot
+Morgan
+Merlin
+show stats -k Merlin -u D5B
+exit

@@ -1,0 +1,10 @@
+signup -username f1a -password a12345A@
+signup -username f1b -password b12345B@
+login -username f1a -password a12345A@
+play against f1b
+Arthur
+Lancelot
+Morgan
+Merlin
+show stats -u f1b -k Merlin
+exit

@@ -1,0 +1,10 @@
+signup -username f5a -password a12345A@
+signup -username f5b -password b12345B@
+login -username f5a -password a12345A@
+play against f5b
+Arthur
+Lancelot
+Morgan
+Merlin
+skill -s fireball -k Merlin
+exit

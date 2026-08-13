@@ -1,0 +1,11 @@
+signup -username bea -password a12345A@
+signup -username beb -password b12345B@
+login -username bea -password a12345A@
+play against beb
+Lancelot
+Galahad
+Morgan
+Merlin
+skill -s berserk -k Galahad
+show details
+exit

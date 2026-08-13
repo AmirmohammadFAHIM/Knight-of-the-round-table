@@ -1,0 +1,10 @@
+signup -username sev -password a12345A@
+signup -username seb -password b12345B@
+login -username sev -password a12345A@
+play against seb
+Arthur
+Merlin
+Mordred
+Galahad
+show turn
+exit

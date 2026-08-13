@@ -1,0 +1,15 @@
+signup -username f2a -password a12345A@
+signup -username f2b -password b12345B@
+login -username f2a -password a12345A@
+play against f2b
+Arthur
+Lancelot
+Morgan
+Merlin
+skill -s fortify
+skip turn
+skip turn
+skip turn
+skill -s fortify
+show stats -k Lancelot -u f2a
+exit

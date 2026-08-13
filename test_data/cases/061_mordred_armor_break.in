@@ -1,0 +1,11 @@
+signup -username aba -password a12345A@
+signup -username abb -password b12345B@
+login -username aba -password a12345A@
+play against abb
+Mordred
+Galahad
+Arthur
+Merlin
+skill -s armor break -k Merlin
+show details
+exit

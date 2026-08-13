@@ -1,0 +1,26 @@
+signup -username sba -password a12345A@
+signup -username sbb -password b12345B@
+login -username sba -password a12345A@
+play against sbb
+Arthur
+Lancelot
+Morgan
+Merlin
+skill -s strike command
+skip turn
+skip turn
+skip turn
+skill -s strike command
+skip turn
+skip turn
+skip turn
+skill -s strike command
+skip turn
+skip turn
+skip turn
+skill -s strike command
+skip turn
+skip turn
+skip turn
+skill -s strike command
+exit

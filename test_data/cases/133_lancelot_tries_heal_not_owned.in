@@ -1,0 +1,11 @@
+signup -username f6a -password a12345A@
+signup -username f6b -password b12345B@
+login -username f6a -password a12345A@
+play against f6b
+Arthur
+Lancelot
+Morgan
+Merlin
+skip turn
+skill -s heal -k Arthur
+exit

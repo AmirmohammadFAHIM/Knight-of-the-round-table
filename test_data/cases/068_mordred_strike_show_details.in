@@ -1,0 +1,11 @@
+signup -username sta -password a12345A@
+signup -username stb -password b12345B@
+login -username sta -password a12345A@
+play against stb
+Mordred
+Galahad
+Arthur
+Merlin
+skill -s strike command
+show details
+exit

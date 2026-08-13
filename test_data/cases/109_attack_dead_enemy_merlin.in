@@ -1,0 +1,22 @@
+signup -username d1a -password a12345A@
+signup -username d1b -password b12345B@
+login -username d1a -password a12345A@
+play against d1b
+Arthur
+Merlin
+Galahad
+Lancelot
+skip turn
+skill -s fireball -k Lancelot
+skip turn
+skip turn
+skill -s fireball -k Lancelot
+skip turn
+skip turn
+skill -s fireball -k Lancelot
+skip turn
+skip turn
+skill -s fireball -k Lancelot
+skip turn
+attack -k Lancelot
+exit

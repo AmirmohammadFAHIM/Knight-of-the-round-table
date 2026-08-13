@@ -1,0 +1,13 @@
+signup -username f4a -password a12345A@
+signup -username f4b -password b12345B@
+login -username f4a -password a12345A@
+play against f4b
+Arthur
+Lancelot
+Morgan
+Merlin
+skip turn
+skip turn
+skip turn
+skill -s fortify
+exit

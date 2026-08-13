@@ -1,0 +1,15 @@
+signup -username dta -password a12345A@
+signup -username dtb -password b12345B@
+login -username dta -password a12345A@
+play against dtb
+Arthur
+Lancelot
+Morgan
+Merlin
+skill -s fortify
+skip turn
+skip turn
+skip turn
+skill -s rally
+show details
+exit

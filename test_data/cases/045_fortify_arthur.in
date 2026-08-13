@@ -1,0 +1,10 @@
+signup -username ca -password a12345A@
+signup -username cb -password b12345B@
+login -username ca -password a12345A@
+play against cb
+Arthur
+Lancelot
+Morgan
+Merlin
+skill -s fortify
+exit

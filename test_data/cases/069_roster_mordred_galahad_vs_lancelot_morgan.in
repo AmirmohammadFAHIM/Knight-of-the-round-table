@@ -1,0 +1,10 @@
+signup -username sixa -password a12345A@
+signup -username sixb -password b12345B@
+login -username sixa -password a12345A@
+play against sixb
+Mordred
+Galahad
+Lancelot
+Morgan
+show turn
+exit

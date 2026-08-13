@@ -1,0 +1,10 @@
+signup -username w2a -password a12345A@
+signup -username w2b -password b12345B@
+login -username w2a -password a12345A@
+play against w2b
+Lancelot
+Galahad
+Arthur
+Merlin
+skill -s life steal -k Merlin
+exit

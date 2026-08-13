@@ -1,0 +1,4 @@
+signup -username u1 -password a12345A@
+signup -username u2 -password b12345B@
+signup -username u1 -password c12345C@
+exit

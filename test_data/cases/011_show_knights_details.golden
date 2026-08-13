@@ -1,0 +1,29 @@
+registered Successfully
+logged in successfully
+characters:
+--------------------
+name: Arthur - class: commander
+HP: 200 - attack: 50 - magic attack: 15 - defense: 60 - speed: 30
+skills: shield bash - fortify - armor break - rally
+--------------------
+name: Mordred - class: commander
+HP: 180 - attack: 40 - magic attack: 20 - defense: 50 - speed: 35
+skills: shield bash - strike command - armor break - rally
+--------------------
+name: Lancelot - class: warrior
+HP: 170 - attack: 60 - magic attack: 5 - defense: 70 - speed: 50
+skills: slash - heavy strike - life steal - berserk
+--------------------
+name: Galahad - class: healer
+HP: 150 - attack: 20 - magic attack: 25 - defense: 40 - speed: 70
+skills: heal - group heal - revive - cleanse
+--------------------
+name: Morgan - class: mage
+HP: 120 - attack: 10 - magic attack: 45 - defense: 35 - speed: 60
+skills: fireball - lightning strike - arcane surge - silence
+--------------------
+name: Merlin - class: mage
+HP: 130 - attack: 5 - magic attack: 55 - defense: 40 - speed: 55
+skills: fireball - lightning strike - ice blast - arcane surge
+--------------------
+

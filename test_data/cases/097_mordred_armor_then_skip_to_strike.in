@@ -1,0 +1,16 @@
+signup -username m9a -password a12345A@
+signup -username m9b -password b12345B@
+login -username m9a -password a12345A@
+play against m9b
+Mordred
+Galahad
+Arthur
+Merlin
+skill -s armor break
+skip turn
+skip turn
+skip turn
+skip turn
+skip turn
+skill -s strike command
+exit

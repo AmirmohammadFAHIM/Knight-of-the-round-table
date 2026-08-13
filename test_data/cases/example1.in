@@ -1,0 +1,29 @@
+signup -username arash -password a12345A@
+signup -username aynaz -password A12345a@
+login -username arash -password a12345A@
+play against arash
+play against aynaz
+Arthur
+lancelot
+morgan
+merlin
+skill -s armor break
+skill -s berserk -k lancelot
+attack -k Arthur
+attack -k Arthur
+attack -k morgan
+attack -k morgan
+skill -s ice blast -k lancelot
+skill -s arcane surge -k morgan
+skill -s ice blast -k lancelot
+skill -s shield bash -k merlin
+show stats -k morgan -u aynaz
+show stats -k lancelot -u arash
+skill -s slash -k morgan
+show stats -k morgan -u aynaz
+skill -s shield bash -k merlin
+skill -s slash -k merlin
+show current menu
+scoreboard
+show scoreboard -t point
+exit

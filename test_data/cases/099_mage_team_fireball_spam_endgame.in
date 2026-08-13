@@ -1,0 +1,20 @@
+signup -username fsa -password a12345A@
+signup -username fsb -password b12345B@
+login -username fsa -password a12345A@
+play against fsb
+Galahad
+Lancelot
+Morgan
+Merlin
+skip turn
+skip turn
+skill -s fireball -k Lancelot
+skill -s fireball -k Lancelot
+skip turn
+skip turn
+skill -s fireball -k Lancelot
+skill -s fireball -k Lancelot
+skip turn
+skip turn
+skill -s lightning strike
+exit

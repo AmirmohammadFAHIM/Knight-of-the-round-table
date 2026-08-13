@@ -1,0 +1,13 @@
+signup -username e4a -password a12345A@
+signup -username e4b -password b12345B@
+login -username e4a -password a12345A@
+play against e4b
+Galahad
+Lancelot
+Morgan
+Merlin
+attack -k Galahad
+skip turn
+skip turn
+skill -s heal -k LaNcElOt
+exit

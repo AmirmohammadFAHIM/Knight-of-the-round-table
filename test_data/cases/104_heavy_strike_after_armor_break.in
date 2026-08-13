@@ -1,0 +1,12 @@
+signup -username hsa -password a12345A@
+signup -username hsb -password b12345B@
+login -username hsa -password a12345A@
+play against hsb
+Arthur
+Lancelot
+Morgan
+Merlin
+skill -s armor break
+skip turn
+skill -s heavy strike -k Merlin
+exit
